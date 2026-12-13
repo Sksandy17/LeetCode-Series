@@ -81,7 +81,7 @@
 - Time Complexity: O(n)
 - Space Complexity: O(1)
 
-### Day-12
+### Day-12:
 #### Nim Game(292)
 - My Approach: If n is divisible by 4, return false. Otherwise, return true. The player who faces a multiple of 4 stones will lose if both players play optimally.
 - Time Complexity: O(1)
@@ -97,7 +97,7 @@
 - Time Complexity: O(n)
 - Space Complexity: O(1)
 
-### Day-13
+### Day-13:
 #### Valid Palindrome(125)
 - My Approach: Use two pointers, one at the beginning and another at the end of the string. Skip special characters, convert both characters to lowercase, and compare them; if all characters match, return true, otherwise return false.
 - Time Complexity: O(n)
@@ -113,14 +113,19 @@
 - Time Complexity: O(n)
 - Space Complexity: O(1)
 
-### Day-14
+### Day-14:
 #### Count of Matches in Tournament(1688)
 - My Approach: If the number of teams is even, half of the teams play matches; if odd, one team gets a bye and the remaining teams play. Add the matches in each round and continue until only one team remains.
 - Time Complexity: O(log n)
 - Space Complexity: O(1)
 
-### Day-15
+### Day-15:
 #### Jewels and Stones(771)
 - My Approach: Use nested for loops to compare each character in stones with every character in jewels. If both characters are equal, increment the count by 1. Finally, return the count.
 - Time Complexity: O(n x m)
+- Space Complexity: O(1)
+
+#### Reverse String(344)
+- My Approach: Use two pointers, left and right. Initialize left = 0 and right = s.length - 1. Swap the characters at both positions, then increment left and decrement right. Repeat until left >= right.
+- Time Complexity: O(n)
 - Space Complexity: O(1)
