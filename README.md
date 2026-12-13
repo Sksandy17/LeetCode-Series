@@ -118,3 +118,9 @@
 - My Approach: If the number of teams is even, half of the teams play matches; if odd, one team gets a bye and the remaining teams play. Add the matches in each round and continue until only one team remains.
 - Time Complexity: O(log n)
 - Space Complexity: O(1)
+
+### Day-15
+#### Jewels and Stones(771)
+- My Approach: Use nested for loops to compare each character in stones with every character in jewels. If both characters are equal, increment the count by 1. Finally, return the count.
+- Time Complexity: O(n x m)
+- Space Complexity: O(1)
