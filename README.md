@@ -129,3 +129,8 @@
 - My Approach: Use two pointers, left and right. Initialize left = 0 and right = s.length - 1. Swap the characters at both positions, then increment left and decrement right. Repeat until left >= right.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+#### A Number After a Double Reversal(2119)
+- My Approach: Store the original number in a variable m. Reverse the number using % 10 to extract the last digit and / 10 to remove it. Reverse the resulting number again using the same logic. Compare the second reversed number with the original value m. If both are equal, return true; otherwise, return false.
+- Time Complexity: O(log n)
+- Space Complexity: O(1)
